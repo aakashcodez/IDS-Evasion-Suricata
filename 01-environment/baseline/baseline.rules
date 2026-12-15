@@ -1,0 +1,1 @@
+alert icmp 192.168.254.1 any -> 192.168.101.20 any (msg:"IDS LAB - ICMP Echo Request Detected"; itype:8; sid:1000001; rev:1;)

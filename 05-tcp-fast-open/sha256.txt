@@ -1,0 +1,2 @@
+8a3e8f7c3e716e2f661efde781c33bc390c1b78eacca79edf36efbe7dd064d34  tfo-alerts.log
+eb0c8ce9cb4ff6673fc2160157153903690d0e410b248025dcb56ad4895b0ba2  tfo-signatures.rules

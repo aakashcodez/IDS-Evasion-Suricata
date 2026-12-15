@@ -1,0 +1,2 @@
+alert icmp 192.168.254.1 any -> 192.168.101.20 any (msg:"IDS LAB - ICMP Echo Request Detected"; itype:8; sid:1000001; rev:1;)
+alert http any any -> 192.168.101.20 8080 (msg:"IDS LAB - Suspicious HTTP Test Request"; flow:established,to_server; http.uri; content:"/ids-lab-test"; sid:1000002; rev:1;)

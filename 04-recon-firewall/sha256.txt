@@ -1,0 +1,2 @@
+bc6fc3071539dd533ba3f2b997e85dbf1e2f30c314d784317e922a8a9c1983c6  firewall-events.log
+8149a40cffda4796a89ffaccf695ee629bb2ef121ddbaa4226fcdae79d8e6cf1  firewall-events-precise.log

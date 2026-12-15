@@ -1,0 +1,9 @@
+12/13/2026-20:13:53.461021  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60761
+12/13/2026-20:16:22.229750  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60753
+12/13/2026-20:14:34.758321  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60709
+12/13/2026-20:15:14.597128  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60789
+12/13/2026-20:15:24.016998  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60759
+12/13/2026-20:15:51.283776  [**] [1:2200036:2] SURICATA TCP option invalid length [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.254.1:60741 -> 192.168.101.20:8080
+12/13/2026-20:15:36.692761  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60719
+12/13/2026-20:16:05.270170  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60773
+12/13/2026-20:16:39.078176  [**] [1:2210064:1] SURICATA STREAM 3way handshake SYN/ACK ignored TFO data [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.101.20:8080 -> 192.168.254.1:60749
